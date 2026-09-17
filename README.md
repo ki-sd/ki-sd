@@ -1,9 +1,10 @@
-# Hello, I'm ki-sd | Java Developer
+# Hello, I'm ki-sd | Java Backend Developer
 
 ### About Me
 * **Blog**: <a href="https://ki-sd.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Tistory-000000?style=flat-square&logo=tistory&logoColor=white" style="vertical-align: middle;"></a>
-* **Current**: 자바/AWS 풀스택 개발자 부트캠프 수강 중 (2026.03 ~ )
-* **Goal**: 견고한 백엔드 설계 능력을 바탕으로, 복잡한 비즈니스 문제를 기술로 해결하는 시니어 개발자로 성장하는 것을 목표로 합니다.
+* **Current**: Java/Spring 기반 백엔드 개발자 취업 준비
+* **Training**: AWS & CI/CD 기반 JAVA 클라우드 Full-Stack 개발자 양성과정 수료 (2026.03 ~ 2026.09, 1,120시간)
+* **Goal**: 데이터 정합성과 안정적인 서비스 흐름을 중요하게 생각하며, Java/Spring 기반의 백엔드 개발 역량을 꾸준히 쌓고 있습니다.
 
 ---
 
@@ -11,9 +12,8 @@
 
 * **Language & Environment**
   <p>
-    <img src="https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" style="vertical-align: middle;">
   </p>
@@ -24,30 +24,34 @@
     <img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=flat-square&logo=spring&logoColor=white" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/Pinia-FFE56FFF?style=flat-square&logo=pinia&logoColor=black" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/Pinia-FFE56F?style=flat-square&logo=pinia&logoColor=black" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/Servlet%2FJSP-007396?style=flat-square&logo=java&logoColor=white" style="vertical-align: middle;">
   </p>
 
-* **Data Access & Message Queue**
+* **Data Access & Backend**
   <p>
     <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/MyBatis_3.5-000000?style=flat-square" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/STOMP-000000?style=flat-square&logo=socketdotio&logoColor=white" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/MyBatis-000000?style=flat-square" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" style="vertical-align: middle;">
   </p>
 
 * **DevOps & Infrastructure**
   <p>
     <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/Kubernetes(k3s)-326CE5?style=flat-square&logo=kubernetes&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" style="vertical-align: middle;">
   </p>
 
 * **Database**
   <p>
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/Oracle_21c-F80000?style=flat-square&logo=oracle&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" style="vertical-align: middle;">
   </p>
 
 * **IDE & Build System**
@@ -62,34 +66,48 @@
 
 * **Certifications**
   <p>
-    <img src="https://img.shields.io/badge/SQLD_Certified-232F3E?style=flat-square&logo=databricks&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/SQLD-232F3E?style=flat-square&logo=databricks&logoColor=white" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/정보처리기사_필기_합격-555555?style=flat-square" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/JLPT_N2-0C4DA2?style=flat-square" style="vertical-align: middle;">
   </p>
 
 * **Core Skills**
-  - **Spring Framework Mastery**: IoC/DI 컨테이너의 라이프사이클을 이해하고, XML 설정 방식부터 Annotation 기반의 Spring Boot 자동 설정까지 프레임워크의 진화 과정을 체득하여 활용할 수 있습니다.
-  - **Architecture & AOP**: MVC 패턴 기반의 완벽한 계층 분리(Controller-Service-DAO)를 구현하며, AOP(관점 지향 프로그래밍)를 활용해 공통 관심사(로깅, 트랜잭션 등)를 분리하는 모듈화 설계 역량을 갖추고 있습니다.
-  - **Database & ORM**: RDBMS(Oracle) 환경에서의 복잡한 엔티티(Match, Reserve, Order 등) 관계 설계 및 제약조건 활용 경험이 있으며, MyBatis를 활용한 동적 쿼리 작성과 데이터베이스 아키텍처 고도화에 능숙합니다.
-  - **Real-time & API Integration**: WebSocket을 활용한 실시간 양방향 통신(채팅 등) 서버 구현 및 Proxy 패턴을 이용한 외부 미디어(YouTube, News) API 연동 데이터 처리 경험이 있습니다.
+  - **Java & Spring Backend**: Spring Boot 기반의 계층형 구조에서 Controller, Service, Data Access의 역할을 분리하고 REST API와 비즈니스 로직을 구현한 경험이 있습니다.
+  - **Data Integrity & Transaction**: MyBatis·JPA와 Oracle을 활용해 관계형 데이터를 처리하고, 트랜잭션과 조건부 UPDATE를 적용하여 상태 변경과 중복 처리 문제를 다뤘습니다.
+  - **External API & Real-time**: YouTube·Naver·Kakao 등 외부 API 연동과 캐싱, WebSocket 기반 실시간 채팅 기능을 구현한 경험이 있습니다.
+  - **CI/CD & Deployment**: Jenkins·Docker·k3s를 활용하여 빌드·테스트·이미지 배포·Rolling Update로 이어지는 CI/CD 파이프라인을 구축했습니다.
 
 ---
 
 ### Featured Projects
 
-#### 1. [Kick-Off : 종합 축구 매칭 및 구장 예약 플랫폼]([[https://github.com/사용자계정/Kick-Off](https://github.com/Kick-Off-SIST/Kick-Off)](https://github.com/Kick-Off-SIST/Kick-Off))
-> **Spring 기반의 사용자 간 매칭, 구장 예약, E-commerce 기능이 통합된 대규모 웹 서비스 (팀 프로젝트)**
-* **Key Achievements**:
-  - **복잡한 비즈니스 로직 구현**: 팀/개인 단위의 매치(Match) 시스템, 구장 예약(Reserve), 쇼핑몰 장바구니(Cart) 및 결제(Order)에 이르는 통합 데이터 트랜잭션 설계 및 구현.
-  - **실시간 소통 및 정보 제공**: `WebSocket`을 도입하여 사용자 간 실시간 채팅(Chat) 환경을 구축하고, `YoutubeProxy` 및 `NewsServer` 구성을 통해 외부 스포츠 미디어 데이터를 비동기적으로 제공.
-  - **체계적인 MVC 아키텍처**: Model-View-Controller 계층의 엄격한 분리와 사용자(Member)/관리자(Admin) 권한에 따른 라우팅 및 데이터 접근 제어 구현.
+#### 1. [EduVantage : AI 기반 통합 학습 관리 플랫폼](https://github.com/java-last-project/EduVantage)
+> **강의 수강부터 학습 진도, 온라인 시험, AI 기반 시험 생성·강의 추천까지 하나의 흐름으로 연결한 LMS 팀 프로젝트**
 
-<!--
-#### 2. [Hotel Management System](https://github.com/ki-sd/HotelManagement)
-> **웹 기반 호텔 인적 자원 및 예약 관리 백엔드 시스템 (개인 프로젝트)**
-* **Key Achievements**:
-  - **Architecture Evolution**: 시스템 성능 및 유지보수성을 위해 순수 JDBC ➔ DBCP ➔ MyBatis 프레임워크로 이어지는 3단계 데이터베이스 아키텍처 리팩토링 수행.
-  - **MVC Routing**: 서블릿(Servlet)과 JSTL/EL을 활용한 동적 Include 방식의 단일 진입점(Front Controller) 렌더링 환경 구축.
--->
+* **Role**: 팀장 · Backend 중심 Full-Stack Developer
+* **Tech**: `Java 21` `Spring Boot` `Spring Security` `MyBatis` `JPA` `Oracle` `PostgreSQL(pgvector)` `Redis` `Vue 3` `Jenkins` `Docker` `k3s`
+* **Key Implementations**:
+  - YouTube 학습 영상의 재생 위치 저장·복원과 영상별 완료 상태, 전체 강의 진도율 연계
+  - 시험 제출 시 객관식 자동 채점과 주관식 채점 대기·결과 확정 흐름 구현
+  - 조건부 UPDATE를 활용한 주관식 답안 선점 로직으로 동시 채점 시 중복 처리 방지
+  - Spring AI 기반 조건별 시험 생성 및 응답 데이터 검증·저장
+  - 오답 데이터를 Embedding하고 PostgreSQL(pgvector) 코사인 유사도 검색을 통해 관련 강의 TOP 3 추천
+  - Jenkins → Gradle Build/Test → Docker Hub → AWS EC2 k3s로 이어지는 CI/CD 파이프라인 구축
+  - replicas 2와 startup/readiness/liveness Probe를 적용한 Rolling Update로 배포 중 서비스 중단 최소화
 
+#### 2. [Kick-Off : K리그 통합 축구 팬 플랫폼](https://github.com/Kick-Off-SIST/Kick-Off)
+> **K리그 경기·구단·선수 정보와 예매·굿즈·커뮤니티 기능을 통합한 팀 프로젝트**
+
+* **Role**: 팀장 · Backend 중심 Full-Stack Developer
+* **Tech**: `Java 21` `Servlet/JSP` `MyBatis` `Oracle` `Vue 3` `JavaScript` `WebSocket`
+* **Key Implementations**:
+  - 구단·선수·경기 목록 및 상세 조회와 검색·필터·정렬 기능 구현
+  - 홈·원정 경기 데이터를 UNION ALL로 통합하고 CASE와 RANK() OVER를 활용해 승점·득실차 기준 구단 순위 산출
+  - Kakao Map API를 활용한 홈경기장 위치·길찾기 및 주변 음식점 정보 제공
+  - Naver News API를 활용한 K리그 관련 최신 뉴스 조회
+  - YouTube Data API 기반 영상 조회와 ConcurrentHashMap을 활용한 1시간 TTL 캐싱 적용
+  - WebSocket 기반 실시간 채팅 및 ConcurrentHashMap을 활용한 세션 관리
+  - 외부 API 비정상 응답 예외 처리와 뉴스 조회 스케줄러 종료 처리 개선
 
 ---
 
@@ -98,25 +116,26 @@
 | Category | Repository / Topic | Main Tech | Link |
 | :--- | :--- | :--- | :--- |
 | **Java** | 자바 핵심 개념 및 트러블슈팅 정리 | `Java` | [<img src="https://img.shields.io/badge/JavaStudy-ED8B00?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-javaStudy) |
-| **Web** | Servlet/JSP 아키텍처 및 DispatcherServlet 구현,<br/>Vue 컴포넌트 출력 | `Servlet` `JSP` `Vue` `NodeJS` | [<img src="https://img.shields.io/badge/WebStudy-007396?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-WebStudy) [<img src="https://img.shields.io/badge/VueStudy-41B883?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-VueStudy) |
-| **Framework** | Spring & SpringBoot 실습 모음 | `SpringFramework` `Spring Boot` `JPA` `Thymeleaf` | [<img src="https://img.shields.io/badge/SpringStudy-6DB33F?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-Spring-Study) [<img src="https://img.shields.io/badge/BootStudy-6DB33F?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-Spring-Boot-Study) |
-| **Database** | Oracle SQL 실습 및 데이터베이스 튜닝 | `Oracle` `MyBatis` | [<img src="https://img.shields.io/badge/OracleStudy-F80000?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-OracleStudy) |
+| **Web** | Servlet/JSP 아키텍처 및 Vue 학습 | `Servlet` `JSP` `Vue` `NodeJS` | [<img src="https://img.shields.io/badge/WebStudy-007396?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-WebStudy) [<img src="https://img.shields.io/badge/VueStudy-41B883?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-VueStudy) |
+| **Framework** | Spring & Spring Boot 실습 모음 | `Spring Framework` `Spring Boot` `JPA` `Thymeleaf` | [<img src="https://img.shields.io/badge/SpringStudy-6DB33F?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-Spring-Study) [<img src="https://img.shields.io/badge/BootStudy-6DB33F?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-Spring-Boot-Study) |
+| **Database** | Oracle SQL 및 MyBatis 실습 | `Oracle` `MyBatis` | [<img src="https://img.shields.io/badge/OracleStudy-F80000?style=flat-square&logo=github&logoColor=white">](https://github.com/ki-sd/2026-03-03-OracleStudy) |
 
 ---
 
 ### Language Proficiency
 * **Korean**: Native
-* **Japanese**: Conversational / Pre-Business (JLPT N2)
-  - 日常会話はスムーズに行え、将来的な日本でのキャリアも視野に入れ、ビジネスレベルの日本語コミュニケーション能力の向上に努めています。
+* **Japanese**: Basic Conversational (JLPT N2)
 * **English**: Basic Technical Reading
 
 ---
 
-### Recent Learning & Troubleshooting
-* **프레임워크 내부 동작 원리 체득**: 단순 스프링 프레임워크 사용을 넘어 `SpringDI`, `SpringAOP`, `SpringMVCProject` 실습을 진행. 객체의 생성과 의존성 주입(DI) 흐름, 프록시 객체 기반의 AOP 동작 원리를 바닥부터 구현하며 견고한 객체지향 설계 기반 확립
-* **Legacy에서 Modern Web으로의 점진적 고도화**: 순수 Servlet/JSP 구조에서 Spring MVC를 거쳐 Thymeleaf를 결합한 Spring Boot 아키텍처로 프로젝트를 마이그레이션하며, 기술 스택 전환에 따른 생산성 향상 원리 파악
-* **실시간 데이터 처리 및 외부 API 연동 (Kick-Off 프로젝트)**: 단방향 HTTP 요청을 넘어 WebSocket을 활용한 세션 관리 및 실시간 채팅 구현. Proxy 서버 패턴을 적용해 CORS 이슈를 방지하고 YouTube 및 뉴스 API 데이터를 안정적으로 파싱하여 제공
-* **데이터 정합성 보장 및 트랜잭션 최적화**: 복잡도 높은 예약 및 결제 로직(`Reserve`, `Order`) 처리 시 발생하는 데이터 불일치 방지를 위해, MyBatis 구조 내 비즈니스(`Service`) 계층과 데이터 접근(`DAO`) 계층을 분리하고 선언적 트랜잭션을 엄격하게 제어
+### Recent Development & Troubleshooting
+* **학습 진도 데이터 처리**: YouTube IFrame Player API의 재생 상태와 서버의 학습 진도 데이터를 연결하고, 주기 저장·일시정지·영상 전환·페이지 이탈 시점을 구분해 진도를 저장하도록 구현했습니다.
+* **시험 상태 및 동시성 제어**: 객관식 자동 채점과 주관식 대기 상태를 분리하고, 조건부 UPDATE를 활용해 동일 답안을 여러 채점자가 동시에 처리하지 않도록 구현했습니다.
+* **AI 시험 생성 및 Vector Search**: Spring AI를 활용해 조건별 시험을 생성하고 응답 구조를 검증했으며, 오답 데이터를 Embedding하여 pgvector 코사인 유사도로 관련 강의를 추천하도록 구현했습니다.
+* **CI/CD 배포 안정화**: Jenkins Agent의 KUBECONFIG 환경 변수, CI 테스트 환경 변수, 애플리케이션 시작 시간에 따른 Startup Probe 문제를 해결하며 k3s Rolling Update 배포 흐름을 구성했습니다.
+* **외부 API 안정성 및 캐싱**: Naver API 비정상 응답에 대한 예외 처리를 보강하고 YouTube API 결과를 TTL 캐싱하여 불필요한 외부 API 호출을 줄였습니다.
+
 ---
 
 ### GitHub Stats
