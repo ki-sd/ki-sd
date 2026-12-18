@@ -80,7 +80,7 @@
 * **Certifications**
   <p>
     <img src="https://img.shields.io/badge/SQLD-232F3E?style=flat-square&logo=databricks&logoColor=white" style="vertical-align: middle;">
-    <img src="https://img.shields.io/badge/정보처리기사-555555?style=flat-square" style="vertical-align: middle;">
+    <img src="https://img.shields.io/badge/HRDK-정보처리기사-005BAC?style=flat-square" style="vertical-align: middle;">
     <img src="https://img.shields.io/badge/JLPT_N2-0C4DA2?style=flat-square" style="vertical-align: middle;">
   </p>
 
